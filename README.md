@@ -12,7 +12,7 @@
 ## 下载
 
 不想编译的话，去 [Releases](https://github.com/wang125394/naiwa-file-deleter/releases) 拿打包好的 zip，
-解压后双击 `naiwa.exe` 就能用。想改代码就往下看「自己编译」。
+解压后双击 `奶蛙文件删除器.exe` 就能用。想改代码就往下看「自己编译」。
 
 ## 玩法
 
