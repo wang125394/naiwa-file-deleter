@@ -9,6 +9,11 @@
 
 ![preview](screenshots/preview.gif)
 
+## 下载
+
+不想编译的话，去 [Releases](https://github.com/wang125394/naiwa-file-deleter/releases) 拿打包好的 zip，
+解压后双击 `naiwa.exe` 就能用。想改代码就往下看「自己编译」。
+
 ## 玩法
 
 1. 双击 `奶蛙文件删除器.exe`，奶蛙出现在屏幕右下角。
@@ -33,8 +38,6 @@
 - **零依赖**：C# 编译成单个 exe（约 1.5 MB），不需要 Python / .NET SDK / 运行时安装包，Win10 / Win11 自带 .NET Framework 直接跑。
 - **四帧 3D 手绘表情**：待机、张嘴、鼓腮咀嚼、大笑，全部保留同一套光照与材质。
 - **音效**：吧唧声、吞咽声、笑声都是程序合成的小 wav，内置在 exe 里。
-
-## 截图
 
 ## 表情帧
 
@@ -76,10 +79,11 @@ build.bat
 ## 结构
 
 ```
-naiwa_pet.cs          主程序（单文件，约 700 行）
-assets/              四帧精灵图 + 三个音效（编译时嵌入 exe）
-tools/               素材生成脚本
-screenshots/         演示截图
+src\naiwa_pet.cs      主程序（单文件，WinForms + Win32 分层窗口）
+assets\              四帧精灵图 + 三个音效（编译时嵌入 exe）
+tools\               素材生成脚本（抠图 / 合成音效 / 生成图标 / 合成展示图）
+screenshots\         cover.png、preview.gif
+naiwa.ico            程序图标
 build.bat            一键编译
 ```
 
@@ -91,4 +95,6 @@ build.bat            一键编译
 
 ## License
 
-MIT
+MIT © 2026 wang125394
+
+奶蛙的四帧形象、音效均已包含在本仓库内，可自由使用与修改。
