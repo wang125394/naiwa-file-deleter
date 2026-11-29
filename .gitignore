@@ -1,0 +1,11 @@
+# 编译产物
+dist/
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 素材生成的原始大图
+raw/
